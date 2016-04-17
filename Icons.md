@@ -1,3 +1,13 @@
+### Navigation Icons
+| Name/purpose           | Icon                     |
+|:-----------------------|--------------------------|
+| document properties    | todo                     |
+| edit label             | todo                     |
+| document merge         | ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-merge.png) |
+| print                  | ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/file-print.png) |
+
+![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-object-properties.png)
+
 ### Edit Toolbar Icons
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-arrow.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-text.png)
@@ -58,9 +68,6 @@
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/horizontal-orientation.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/vertical-orientation.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/select-product.png)
-
-![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-merge.png)
-![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-object-properties.png)
 
 ### Obsolete Icons
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-bucket-fill.png)
