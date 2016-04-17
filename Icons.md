@@ -4,7 +4,7 @@
 
 (todo) Edit label
 
-![Document merge](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-merge.png) Document merge
+![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-merge.png) Document merge
 
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/file-print.png) Print
 
