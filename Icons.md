@@ -1,13 +1,15 @@
 ### Main Navigation Icons (32x32)
-| Name/purpose           | Icon                     |
-|:-----------------------|--------------------------|
-| document properties    | todo                     |
-| edit label             | todo                     |
-| document merge         | ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-merge.png) |
-| print                  | ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/file-print.png) |
+
+(todo) Document properties
+
+(todo) Edit label
+
+![Document merge](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-merge.png) Document merge
+
+![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/file-print.png) Print
 
 ### Misc (24x24)
-![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-object-properties.png)
+![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-object-properties.png) Object Properties
 
 ### Edit Toolbar Icons (24x24,16x16)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-arrow.png)
