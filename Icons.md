@@ -1,4 +1,4 @@
-### Navigation Icons
+### Main Navigation Icons (32x32)
 | Name/purpose           | Icon                     |
 |:-----------------------|--------------------------|
 | document properties    | todo                     |
@@ -6,9 +6,10 @@
 | document merge         | ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-merge.png) |
 | print                  | ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/file-print.png) |
 
+### Misc (24x24)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-object-properties.png)
 
-### Edit Toolbar Icons
+### Edit Toolbar Icons (24x24,16x16)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-arrow.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-text.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-box.png)
@@ -26,7 +27,7 @@
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/zoom-original.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/zoom-out.png)
 
-### Objects Menu Icons
+### Objects Menu Icons (16x16)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/16x16/actions/glabels-order-bottom.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/16x16/actions/glabels-order-top.png)
 
@@ -45,13 +46,13 @@
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/16x16/actions/glabels-center-vert.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/16x16/actions/glabels-center-horiz.png)
 
-### File Toolbar/Menu Icons
+### File Toolbar/Menu Icons (24x24,16x16)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/file-new.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/file-open.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/file-save.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/file-save-as.png)
 
-### Small Button Icons
+### Small Button Icons (24x24)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-format-text-bold.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-format-text-italic.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-format-text-underline.png)
@@ -63,7 +64,7 @@
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-valign-text-top.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/edit-clear.png)
 
-### Large Button Icons
+### Large Button Icons (32x32)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/file-print.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/horizontal-orientation.png)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/32x32/actions/vertical-orientation.png)
