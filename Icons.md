@@ -12,6 +12,7 @@
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/24x24/actions/glabels-object-properties.png) Object Properties
 
 ### Edit Toolbar Icons (22x22,16x16)
+<img href="https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/22x22/actions/glabels-arrow.svg">
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/22x22/actions/glabels-arrow.svg?raw=true)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/22x22/actions/glabels-text.svg)
 ![](https://github.com/jimevins/glabels-qt/blob/master/glabels/icons/22x22/actions/glabels-box.svg)
