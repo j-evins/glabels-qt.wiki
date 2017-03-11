@@ -20,8 +20,9 @@ Hij/Klm
 
 
 ```
-$ cd *test*
+$ cd test
 ```
+
 <pre>
-$ cd <b><i>test</i></b>
+$ cd <i>'test_directory'</i>
 </pre>
