@@ -19,3 +19,9 @@ Hij/Klm
 -------
 
 
+```
+$ cd *test*
+```
+<pre>
+$ cd <b><i>test</i></b>
+</pre>
