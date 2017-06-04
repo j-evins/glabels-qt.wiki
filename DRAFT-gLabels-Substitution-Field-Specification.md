@@ -19,6 +19,8 @@ number of digits, leading zeros, fixed width, left or right justification,
 etc.  Perhaps something like `${NAME:%-10s}`, i.e.
 `${field-name:printf-style-format}`.
 
+[flags][width][.precision][length]type
+
 
 ## Default Values
 It would also be desirable to specify a default value.  (Or an initial value
