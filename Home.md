@@ -23,8 +23,8 @@ There are currently no official releases of gLabels 4.  However, the latest cont
 
 The latest bleeding-edge version of gLabels can be cloned from its Github repository.
 
-- [gLabels 4.0 GitHub Repository](https://github/jimevins/glabels-qt)
-- [gLabels 3.x GitHub Repository](https://github/jimevins/glabels) (Older GTK version) 
+- [gLabels 4.0 GitHub Repository](https://github.com/jimevins/glabels-qt)
+- [gLabels 3.x GitHub Repository](https://github.com/jimevins/glabels) (Older GTK version) 
 
 
 #### License
