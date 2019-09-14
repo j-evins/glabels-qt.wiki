@@ -15,6 +15,12 @@ data source, such as a CSV file.
 
 [[/images/cover-image.png]]
 
+#### Getting The Code
+
+- **gLabels 4.0**
+    - There are currently no official releases of gLabels 4.  However, the latest continuous integration snapshots are available on the [gLabels 4.0 Releases](https://github.com/jimevins/glabels-qt/releases) page. Continuous integration snapshots are not official releases.  They represent the latest bleeding-edge development (unstable) code. 
+
+
 #### License
 
 gLabels-qt is free software: you can redistribute it and/or modify
