@@ -17,12 +17,6 @@ data source, such as a CSV file.
 
 #### Getting The Code
 
-There are currently no official releases of gLabels 4.  However, the latest continuous integration snapshots are available on the [gLabels 4.0 Releases](https://github.com/jimevins/glabels-qt/releases) page. Continuous integration snapshots are not official releases.  They represent the latest bleeding-edge development (unstable) code.
-
- - [gLabels 4.0 Releases](https://github.com/jimevins/glabels-qt/releases)
-
-The latest bleeding-edge version of gLabels can be cloned from its Github repository.
-
 - [gLabels 4.0 GitHub Repository](https://github.com/jimevins/glabels-qt)
 - [gLabels 3.x GitHub Repository](https://github.com/jimevins/glabels) (Older GTK version) 
 
