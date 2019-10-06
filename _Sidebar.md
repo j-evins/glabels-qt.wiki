@@ -2,6 +2,5 @@
 
 Navigation
 ==========
-[[Home|Home]]
-
-[[GNU-General-Public-License|GNU General Public License]]
+- [[Home|Home]]
+- [[GNU-General-Public-License|GNU General Public License]]
