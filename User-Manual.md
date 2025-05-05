@@ -40,4 +40,3 @@ Reference:
 - [[glabels-batch Manpage|UserManual/man/glabels-batch-qt]]
 - [[gLabels Substitution Field Specification|UserManual/SubstitutionFieldSpec]]
 
-
