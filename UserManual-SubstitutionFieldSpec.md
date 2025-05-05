@@ -109,4 +109,3 @@ ${ADDR1}${ADDR2:n}
 ${CITY} ${STATE} ${ZIP}
 ```
 `${ADDR2}` would be printed on its own line, only if it is set and non-empty.
-
