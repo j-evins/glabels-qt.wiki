@@ -15,6 +15,7 @@ data source, such as a CSV file.
 
 [[/images/cover-image.png]]
 
+
 #### Getting The Code
 
 - [gLabels 4.0 GitHub Repository](https://github.com/jimevins/glabels-qt)
